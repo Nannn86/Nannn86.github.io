@@ -84,7 +84,6 @@ window.WORK_CATALOG = {
       credits: { zh: '作者：叶晓兰；视觉制作者：叶晓兰、王子依', en: 'Artist: Ye Xiaolan; Visual production: Ye Xiaolan, Wang Ziyi' },
       media: { type: 'video', src: 'media/works/归来去/video.m4v', embed: 'https://player.vimeo.com/video/1251001117?autopause=0&player_id=0&app_id=58479' },
       gallery: [
-        { src: 'media/works/归来去/gallery-01-1920.jpg', caption: '现场表演 / Live performance' },
         { src: 'media/works/归来去/brush-v1.png', caption: '“妙笔生花”V1 结构 / Miaobi Shenghua V1 structure', aspect: 'portrait' }
       ],
       process: [
