@@ -1,0 +1,86 @@
+/* Home is an immersive star map; interior pages retain their paper layout. */
+.home-nav,.home-note,.home-location{display:none}
+.is-home{padding:0;background:#03080d;color:#e8edf0}
+.is-home .topbar{right:0;height:76px;background:linear-gradient(#03080ddd,transparent);border:0;backdrop-filter:none;grid-template-columns:1fr auto 1fr}
+.is-home .brand{font:14px 'Courier New',monospace;letter-spacing:.24em;font-weight:400;white-space:nowrap}
+.is-home #current{display:none}
+.is-home .home-nav{display:flex;gap:clamp(16px,2.1vw,34px);font:9px 'Courier New',monospace;letter-spacing:.1em}
+.home-nav a{padding:12px 0;color:#b5c2cb;transition:color .2s}
+.home-nav a:hover,.home-nav a:focus-visible{color:white}
+.is-home .tools{gap:24px}
+.is-home .tools #menuButton{display:block}
+.is-home .tools #menuButton span{display:none}
+.is-home .tools #menuButton b{font:22px 'Courier New',monospace;font-weight:400}
+.is-home .side-nav{width:280px;inset:76px 0 0 auto;background:rgba(6,14,22,.97);border-color:#283640;color:#d7e2e9;transform:translateX(100%);visibility:hidden;transition:transform .3s,visibility .3s}
+.is-home .side-nav.open{transform:none;visibility:visible}
+.is-home .side-nav nav a{border-color:#283640;font-size:12px;padding:18px 0}
+.is-home .side-nav small{color:#94a6b2}
+.is-home .home{height:100svh;min-height:780px;background:#03080d;animation:none}
+.is-home .home-base{background:linear-gradient(145deg,#020609,#08121c 65%,#03080d)}
+.is-home .shade{pointer-events:none;background:linear-gradient(90deg,rgba(0,4,7,.2),transparent 45%)}
+.is-home .home-copy{left:var(--pad);top:13%;pointer-events:none}
+.is-home .home-copy>p{font:10px 'Courier New',monospace;letter-spacing:.12em}
+.is-home .home-copy h1{max-width:min(72vw,880px);font:clamp(34px,3.7vw,58px)/1.04 Georgia,'Songti SC',serif;letter-spacing:-.035em;margin:6vh 0 24px;color:#f0f2f2}
+.home-title-cn,.home-title-en{display:none}.home-title-cn{font-family:'Songti SC','STSong',Georgia,serif;letter-spacing:.02em}.home-title-en{font-size:.88em;letter-spacing:.015em}
+html[lang="zh-CN"] .home-title-cn,html[lang="en"] .home-title-en{display:block}
+.is-home .home-identity{max-width:min(78vw,840px);margin:0;color:#d2e0e8;font-size:10px;line-height:1.6;letter-spacing:.075em}
+.is-home .home-introduction{max-width:min(50vw,610px);margin-top:18px;color:#aabcc7}
+.is-home .home-introduction p{margin:0;font-size:12px;line-height:1.85;letter-spacing:.025em}
+.is-home .home-note{display:block;position:absolute;left:var(--pad);top:53%;font:9px/1.9 'Courier New',monospace;letter-spacing:.14em;color:#a7b8c4;pointer-events:none}
+.home-note b{display:block;margin-bottom:13px;font:28px/1 'Courier New',monospace;color:#d9e1e7;font-weight:400}
+.is-home .home-poetry{position:absolute;inset:0;pointer-events:none;color:#b8cad4;font-family:'Songti SC','STSong',Georgia,serif;text-shadow:0 2px 18px #02070d}
+.is-home .poem-fragment{position:absolute;max-width:360px;font-size:clamp(9px,.75vw,12px);line-height:1.65;letter-spacing:.13em;opacity:.38}
+.is-home .home-poetry .en{font-family:Georgia,"Times New Roman",serif;letter-spacing:.045em}
+.is-home .poem-1{left:55%;top:20%;opacity:.5}
+.is-home .poem-2{right:6%;top:39%;max-width:310px;opacity:.32}
+.is-home .poem-3{left:31%;top:57%;max-width:310px;opacity:.3}
+.is-home .poem-4{left:6%;top:71%;max-width:350px;opacity:.4}
+.is-home .home-location{display:block;position:absolute;right:var(--pad);top:66%;border-left:1px solid #61758566;padding:14px 0 0 14px;font:9px/1.8 'Courier New',monospace;letter-spacing:.13em;color:#a7b8c4}
+.home-location span{display:block;margin-top:30px}
+.is-home .point{gap:18px;min-height:48px;padding:6px 10px 6px 6px;align-items:flex-start;border:0;border-radius:0;background:none;backdrop-filter:none;box-shadow:none;font:12px/1.3 'Courier New',monospace;letter-spacing:.12em;text-shadow:0 2px 10px #02070d;transform:none}
+.is-home .point i{flex-shrink:0;display:block;width:16px;height:16px;margin-top:0;border:1.5px solid #edf8ff;background:#6f94aa;border-radius:50%;box-shadow:0 0 0 4px #a3c7dd2b,0 0 20px #a3c7dd70;animation:none;transition:box-shadow .25s,background .25s}
+.is-home .point span{opacity:1;font-weight:400;color:#edf5f8}
+.is-home .point small{display:block;margin-top:10px;font:8px/1.2 'Courier New',monospace;letter-spacing:.12em;color:#94a8b6;white-space:nowrap}
+.is-home .point:hover i,.is-home .point:focus-visible i{background:#e2f6ff;box-shadow:0 0 0 5px #a3c7dd55,0 0 30px #a3c7dd99}
+.is-home .point:hover small,.is-home .point:focus-visible small{color:#d0e5f2}
+.is-home a:focus-visible,.is-home button:focus-visible{outline:1px solid #cee8fa;outline-offset:6px}
+.is-home .p1{--x:80%;--y:15%}.is-home .p2{--x:63%;--y:33%}.is-home .p3{--x:70%;--y:50%}
+.is-home .p4{--x:40%;--y:66%}.is-home .p5{--x:23%;--y:82%}.is-home .p6{--x:57%;--y:85%}
+.is-home .home-foot{bottom:26px;font-size:8px;letter-spacing:.13em;color:#8fa4b2;gap:35px}
+@media(max-width:1100px){.is-home .home-nav{gap:15px;font-size:8px}.is-home .brand{font-size:12px;letter-spacing:.17em}.is-home .tools{gap:16px}.is-home .home-copy h1{font-size:4.9vw}}
+@media(max-width:900px){
+  .is-home .topbar{height:66px;grid-template-columns:1fr auto}
+  .is-home .home-nav{display:none}
+  .is-home .side-nav{inset:66px 0 0 auto;width:min(340px,100%)}
+  .is-home .side-nav nav a{font-size:20px}
+  .is-home .home{min-height:900px}
+  .is-home .home-copy{top:12%}
+  .is-home .home-copy h1{font-size:clamp(34px,6.7vw,59px);margin-top:38px}
+  .is-home .home-introduction{max-width:min(72vw,560px)}
+  .is-home .poem-fragment{font-size:10px}
+  .is-home .poem-1{left:59%;top:21%;max-width:270px}
+  .is-home .poem-2{right:4%;top:42%;max-width:250px}
+  .is-home .poem-3{left:7%;top:62%;max-width:240px}
+  .is-home .poem-4{left:7%;top:76%;max-width:285px}
+  .is-home .home-note{top:44%;font-size:8px}
+  .is-home .home-location{display:none}
+  .is-home .p1{--x:67%;--y:34%}.is-home .p2{--x:44%;--y:46%}.is-home .p3{--x:66%;--y:57%}
+  .is-home .p4{--x:33%;--y:69%}.is-home .p5{--x:17%;--y:82%}.is-home .p6{--x:63%;--y:88%}
+  .is-home .point{font-size:10px;gap:14px}.is-home .point small{font-size:7px;letter-spacing:.035em}
+  .is-home .home-foot{grid-template-columns:1fr auto}.is-home .home-foot span:first-child{display:block}.is-home .home-foot span:nth-child(2){display:none}
+}
+@media(max-width:500px){
+  .is-home .home{min-height:850px}
+  .is-home .home-copy{top:11%}.is-home .home-copy h1{font-size:clamp(29px,8vw,40px);margin:29px 0 18px}
+  .is-home .home-identity{max-width:88vw;font-size:8px;line-height:1.55;letter-spacing:.025em}
+  .is-home .home-introduction{max-width:82vw;margin-top:13px}.is-home .home-introduction p{font-size:10px;line-height:1.65;letter-spacing:0}
+  .is-home .poem-fragment{display:none;font-size:8px;line-height:1.55;letter-spacing:.09em}
+  .is-home .poem-1{display:block;left:auto;right:5%;top:47%;max-width:225px}
+  .is-home .poem-4{display:block;left:6%;top:76%;max-width:245px}
+  .is-home .home-note{top:49%;font-size:7px;line-height:1.8}
+  .is-home .point{font-size:9px;gap:12px;max-width:43%}.is-home .point i{width:13px;height:13px}
+  .is-home .point small{font-size:6px;margin-top:8px}
+  .is-home .p1{--x:65%;--y:33%}.is-home .p3{--x:61%;--y:56%}.is-home .p6{--x:59%;--y:88%}
+  .is-home .home-foot{font-size:6px;letter-spacing:.03em;bottom:18px;gap:12px}
+}
+@media(prefers-reduced-motion:reduce){.is-home .side-nav,.is-home .point i{transition:none}}
